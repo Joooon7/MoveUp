@@ -163,7 +163,7 @@ O sistema registra os dias consecutivos em que o usuário conclui um treino.
 - E-mail: teste@moveup.com
 - Senha: 123456
 
-A autenticação é simulada para fins acadêmicos.
+A autenticação é simulada.
 
 ## 📈 Evolução desde o Checkpoint 1
 
@@ -182,28 +182,14 @@ A mudança do FlutterFlow para o Android Studio permitiu maior controle sobre o 
 - Progresso vinculado à instalação do aplicativo.
 - Ausência de integração com banco de dados online.
 
-## 🔮 Melhorias futuras
-
-- Autenticação real de usuários.
-- Banco de dados online.
-- Treinos personalizados.
-- Widget de Streak.
-- Notificações de incentivo.
-- Edição de perfil.
-- Novos exercícios e recompensas.
-
 ## 🎥 Vídeo de demonstração
 
-Link será disponibilizado após a gravação.
 
 ## 👥 Integrantes
 
-- INSERIR NOME E RA DOS INTEGRANTES
-
-## 📄 Status do projeto
-
-Checkpoint 1 — Concluído.
-
-Checkpoint 2 — Protótipo funcional desenvolvido.
-
-Projeto acadêmico em evolução.
+- Gabriel Pereira de Almeida RA:2026109694
+- Rafael Santana de Souza RA:2026110846
+- Renan Rodrigues Santos RA:2026103483
+- João Pedro de Almeida Silva RA:2026110707
+- Jean Carlos Gonçalves da Costa RA:2026107530
+- Pedro Henrique Pilla Pepe RA:2026106780

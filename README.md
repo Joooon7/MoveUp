@@ -194,6 +194,10 @@ A mudança do FlutterFlow para o Android Studio permitiu maior controle sobre o 
 
 ## 🎥 Vídeo de demonstração
 
+Confira a apresentação do protótipo funcional do MoveUp,
+desenvolvido para o Checkpoint 2 da FMU.
+
+[▶️ Assistir à demonstração do MoveUp]((https://www.youtube.com/watch?v=aW7w-J2bNxo))
 
 ## 👥 Integrantes
 

@@ -3,7 +3,11 @@
 
 ### Sua evolução começa aqui.
 
-![Logo MoveUp](app/src/main/res/drawable/logo_moveup.png)
+
+<p align="center">
+  <img src="logo_moveup.png" width="200">
+</p>
+
 
 ## 🎓 Projeto acadêmico
 
@@ -119,22 +123,28 @@ O sistema registra os dias consecutivos em que o usuário conclui um treino.
 | Atleta dedicado | 15 dias consecutivos |
 | Lenda MoveUp | 30 dias consecutivos |
 
+
 ## 📱 Capturas do protótipo
+
+### Ícone do aplicativo
+
+<img src="1-Imagem-do-app.png" width="250">
 
 ### Boas-vindas e login
 
-<img src="screenshots/01-boas-vindas.png" width="250">
-<img src="screenshots/02-login.png" width="250">
+<img src="2-Boas-Vindas.png" width="250"> <img src="4-Login.png" width="250">
 
 ### Cadastro e página principal
 
-<img src="screenshots/03-cadastro.png" width="250">
-<img src="screenshots/04-home.png" width="250">
+<img src="3-Cadastro.png" width="250"> <img src="5-Home-App.png" width="250">
 
-### Treinos e perfil
+### Sistema de treinos
 
-<img src="screenshots/05-treinos.png" width="250">
-<img src="screenshots/06-perfil.png" width="250">
+<img src="6-Treinos.png" width="250">
+
+### Perfil e conquistas
+
+<img src="7-Perfil-pt1.png" width="250"> <img src="8-Perfil-pt2.png" width="250">
 
 ## ⚙️ Como executar o projeto
 

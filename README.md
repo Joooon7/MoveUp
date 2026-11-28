@@ -183,7 +183,6 @@ No Checkpoint 2, a proposta evoluiu para um protótipo funcional desenvolvido no
 
 Foram implementadas telas navegáveis, validação de dados, sistema de exercícios, acompanhamento de progresso, Streak, recompensas e armazenamento local.
 
-A mudança do FlutterFlow para o Android Studio permitiu maior controle sobre o código-fonte e a aplicação prática dos conceitos de Programação Orientada a Objetos.
 
 ## 🚧 Limitações atuais
 
